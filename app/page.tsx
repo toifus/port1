@@ -2,14 +2,14 @@ import Image from "next/image";
 import Header from "@/components/UI/layout/Header";
 import Img from "@/public/bbe9c9969f40122292dd33b38371e1b6.jpg"
 import { Url } from "next/dist/shared/lib/router/router";
-import Vec from '@/public/Vector (1).svg'
+import Vec from '@/public/Vector.svg'
 
 export default function Home() {
   return (
     <div className="bg-[url('https://i.pinimg.com/originals/08/7a/b7/087ab779ef05bb3d6ea12d52c2cefca1.gif')] bg-cover bg-transparent">
       
       <Header/>
-    <div className="bg-cover pb-128 flex pl-[125px] pt-20 ">
+    <div className="bg-cover pb-25 flex pl-[125px] pt-20 ">
       <div className=" text-black flex gap-[550px] pt-16 m-auto container">
 
         <div className="flex flex-col w-110 p-3 rounded-2xl bg-white/40 bg-opacity-[200] gap-4">
@@ -24,6 +24,14 @@ export default function Home() {
 
       </div>      
     </div>
+
+    <Image
+      src={Vec}
+      width={2600}
+      height={86}
+      alt=""
+    
+    />
 
       
 
