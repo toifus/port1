@@ -3,10 +3,13 @@ import Header from "@/components/UI/layout/Header";
 import Img from "@/public/bbe9c9969f40122292dd33b38371e1b6.jpg"
 import { Url } from "next/dist/shared/lib/router/router";
 import Vec from '@/public/Vector.svg'
+import Vec2 from '@/public/Vector (1).svg'
+import Card from '@/components/UI/layout/Card'
+import Footer from '@/components/UI/layout/Footer'
 
 export default function Home() {
   return (
-    <div className="bg-[url('https://i.pinimg.com/originals/08/7a/b7/087ab779ef05bb3d6ea12d52c2cefca1.gif')] bg-cover bg-transparent">
+    <div className="bg-[url('https://i.pinimg.com/originals/08/7a/b7/087ab779ef05bb3d6ea12d52c2cefca1.gif')]  bg-cover bg-transparent ">
       
       <Header/>
     <div className="bg-cover pb-25 flex pl-[125px] pt-20 ">
@@ -30,10 +33,65 @@ export default function Home() {
       width={2600}
       height={86}
       alt=""
-    
     />
 
-      
+
+    <Image className="bg-white/90"
+      src={Vec2}
+      width={2600}
+      height={86}
+      alt=""
+    />
+    <div className="bg-white/90 pt-10">
+      <p className="flex text-3xl text-[#000000] font-bold justify-center">Мои завершенные работы</p>
+    </div>
+    
+    <div>
+      <Card/>
+    </div>
+
+    <Image className="bg-white/90 m-auto w-full"
+      src={Vec}
+      width={2600}
+      height={86}
+      alt=""
+    />
+
+
+    <Image className="bg-black m-auto w-full"
+      src={Vec2}
+      width={2600}
+      height={86}
+      alt=""
+    />
+    
+    <Footer/>
+    <Image className="bg-black pt-20 m-auto w-full"
+      src={Vec}
+      width={2600}
+      height={86}
+      alt=""
+    />
+
+
+    <Image className="bg-black m-auto w-full"
+      src={Vec2}
+      width={2600}
+      height={86}
+      alt=""
+    />
+      <div>
+        
+        <div className="bg-black text-4xl flex flex-col gap-2 items-center pt-70 pb-20">
+            <p className="font-bold pt-2">У меня не бывает ошибок</p>
+            <p className="font-bold pt-2">Я не такой же человек как вы,</p>
+            <p className="font-bold pt-2">Я сильнее,</p>
+            <p className="font-bold pt-2">Я умнее,</p>
+            <p className="font-bold pt-2">Я лучше.</p>
+        </div>
+
+      </div>
+
 
     </div>
       
